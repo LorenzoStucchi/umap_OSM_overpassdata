@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
 <note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
-<meta osm_base="2026-12-15T22:46:59Z" areas="2026-12-15T19:46:39Z"/>
+<meta osm_base="2026-12-20T09:25:34Z" areas="2026-12-20T07:24:42Z"/>
 
   <node id="21226369" lat="45.4684048" lon="9.1755230" version="25" timestamp="2026-09-28T22:55:57Z" changeset="189701847" uid="5164" user="woodpeck">
     <tag k="description" v="Area STIBM: Mi1"/>
@@ -11554,16 +11554,23 @@
     <tag k="payment:debit_cards" v="yes"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="2480566230" lat="45.4623990" lon="9.2086093" version="6" timestamp="2024-10-16T15:41:21Z" changeset="157971170" uid="69259" user="DnaX">
+  <node id="2480566230" lat="45.4623990" lon="9.2086093" version="7" timestamp="2026-12-18T14:01:25Z" changeset="193467169" uid="23926999" user="PrUsT2">
+    <tag k="addr:housenumber" v="5"/>
+    <tag k="addr:postcode" v="20129"/>
+    <tag k="addr:street" v="Corso Ventidue Marzo"/>
     <tag k="amenity" v="ice_cream"/>
     <tag k="brand" v="Grom"/>
     <tag k="brand:wikidata" v="Q3776892"/>
+    <tag k="check_date" v="2026-12-18"/>
+    <tag k="check_date:opening_hours" v="2026-12-18"/>
     <tag k="cuisine" v="ice_cream"/>
     <tag k="indoor_seating" v="yes"/>
-    <tag k="name" v="Grom"/>
+    <tag k="name" v="GROM"/>
+    <tag k="opening_hours" v="Su-Fr 11:00-23:30; Sa 11:00-00:00"/>
     <tag k="outdoor_seating" v="no"/>
+    <tag k="phone" v="+39 02 55199175"/>
     <tag k="takeaway" v="yes"/>
-    <tag k="website" v="https://www.grom.it/"/>
+    <tag k="website" v="https://gromgelato.com/pages/negozio/milano-corso-xxii-marzo"/>
     <tag k="wheelchair" v="no"/>
   </node>
   <node id="2483229241" lat="45.4657744" lon="9.1962668" version="9" timestamp="2026-08-29T08:58:19Z" changeset="188185654" uid="18828247" user="Dasc3er">
@@ -23240,7 +23247,7 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="4207084490" lat="45.4878516" lon="9.1719419" version="2" timestamp="2026-12-15T11:28:59Z" changeset="193324240" uid="24866937" user="Estetica Dentale sas">
+  <node id="4207084490" lat="45.4878516" lon="9.1719419" version="3" timestamp="2026-12-16T19:47:19Z" changeset="193393166" uid="18511019" user="Senihtu">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:country" v="IT"/>
     <tag k="addr:housenumber" v="43"/>
@@ -23251,7 +23258,7 @@
     <tag k="healthcare" v="dentist"/>
     <tag k="healthcare:speciality" v="dental_oral_maxillo_facial_surgery;orthodontics;dentist"/>
     <tag k="name" v="Estetica Dentale sas"/>
-    <tag k="opening_hours" v="Mo-Fr 9:00- 19:00"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-19:00"/>
     <tag k="operator" v="Gianfranco"/>
     <tag k="website" v="https://www.esteticadentale.info/"/>
     <tag k="wheelchair" v="yes"/>
@@ -40282,13 +40289,14 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="9836271854" lat="45.4746191" lon="9.1947419" version="5" timestamp="2026-07-13T12:45:20Z" changeset="185652011" uid="11242131" user="ja+">
+  <node id="9836271854" lat="45.4746191" lon="9.1947419" version="6" timestamp="2026-12-18T11:17:57Z" changeset="193459990" uid="23926999" user="PrUsT2">
     <tag k="description" v="Area STIBM: Mi1"/>
     <tag k="name" v="Turati"/>
     <tag k="name:it" v="Turati"/>
     <tag k="name:ja" v="トゥラーティ"/>
     <tag k="network" v="STIBM"/>
     <tag k="network:wikidata" v="Q65125405"/>
+    <tag k="opening_hours" v="Mo-Su 05:30-00:30"/>
     <tag k="operator" v="Azienda Trasporti Milanesi"/>
     <tag k="operator:short" v="ATM"/>
     <tag k="operator:wikidata" v="Q381955"/>
@@ -40297,17 +40305,19 @@
     <tag k="start_date" v="1990"/>
     <tag k="station" v="subway"/>
     <tag k="subway" v="yes"/>
+    <tag k="website" v="https://metropolitanadimilano.it/"/>
     <tag k="wheelchair" v="yes"/>
     <tag k="wikidata" v="Q2259340"/>
     <tag k="wikipedia" v="it:Turati (metropolitana di Milano)"/>
   </node>
-  <node id="9836271855" lat="45.4700892" lon="9.1927671" version="7" timestamp="2026-07-13T12:45:20Z" changeset="185652011" uid="11242131" user="ja+">
+  <node id="9836271855" lat="45.4700892" lon="9.1927671" version="8" timestamp="2026-12-18T11:17:56Z" changeset="193459990" uid="23926999" user="PrUsT2">
     <tag k="description" v="Area STIBM: Mi1"/>
     <tag k="name" v="Montenapoleone"/>
     <tag k="name:it" v="Montenapoleone"/>
     <tag k="name:ja" v="モンテナポレオーネ"/>
     <tag k="network" v="STIBM"/>
     <tag k="network:wikidata" v="Q65125405"/>
+    <tag k="opening_hours" v="Mo-Su 05:30-00:30"/>
     <tag k="operator" v="Azienda Trasporti Milanesi"/>
     <tag k="operator:short" v="ATM"/>
     <tag k="operator:wikidata" v="Q381955"/>
@@ -40316,6 +40326,7 @@
     <tag k="start_date" v="1990"/>
     <tag k="station" v="subway"/>
     <tag k="subway" v="yes"/>
+    <tag k="website" v="https://metropolitanadimilano.it/"/>
     <tag k="wheelchair" v="yes"/>
     <tag k="wikidata" v="Q2258690"/>
     <tag k="wikipedia" v="it:Montenapoleone (metropolitana di Milano)"/>
@@ -40620,11 +40631,12 @@
     <tag k="wikidata" v="Q1088753"/>
     <tag k="wikipedia" v="it:Lodi TIBB"/>
   </node>
-  <node id="9850493689" lat="45.4515333" lon="9.2032066" version="5" timestamp="2026-07-13T12:45:20Z" changeset="185652011" uid="11242131" user="ja+">
+  <node id="9850493689" lat="45.4515333" lon="9.2032066" version="7" timestamp="2026-12-18T11:17:56Z" changeset="193459990" uid="23926999" user="PrUsT2">
     <tag k="description" v="Area STIBM: Mi1"/>
     <tag k="name" v="Porta Romana"/>
     <tag k="network" v="STIBM"/>
     <tag k="network:wikidata" v="Q65125405"/>
+    <tag k="opening_hours" v="Mo-Su 05:30-00:30"/>
     <tag k="operator" v="Azienda Trasporti Milanesi"/>
     <tag k="operator:short" v="ATM"/>
     <tag k="operator:wikidata" v="Q381955"/>
@@ -40633,6 +40645,7 @@
     <tag k="start_date" v="1990"/>
     <tag k="station" v="subway"/>
     <tag k="subway" v="yes"/>
+    <tag k="website" v="https://metropolitanadimilano.it/"/>
     <tag k="wheelchair" v="yes"/>
     <tag k="wikidata" v="Q1088096"/>
     <tag k="wikipedia" v="it:Porta Romana (metropolitana di Milano)"/>
@@ -63051,7 +63064,7 @@
     <tag k="wikipedia" v="it:Chiesa di Santa Maria della Vittoria (Milano)"/>
   </way>
   <way id="313453080" version="5" timestamp="2026-12-13T18:08:48Z" changeset="193245947" uid="506470" user="L987">
-    <center lat="45.4890254" lon="9.2578112"/>
+    <center lat="45.4892971" lon="9.2575296"/>
     <nd ref="3194323366"/>
     <nd ref="3194323367"/>
     <nd ref="3194323368"/>
