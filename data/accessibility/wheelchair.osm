@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<osm version="0.6" generator="Overpass API via overpass-rust v.0.3.6">
 <note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
-<meta osm_base="2026-12-20T09:25:34Z" areas="2026-12-20T07:24:42Z"/>
+<meta osm_base="2026-12-23T09:41:34Z" areas="2026-12-23T08:46:43Z"/>
 
   <node id="21226369" lat="45.4684048" lon="9.1755230" version="25" timestamp="2026-09-28T22:55:57Z" changeset="189701847" uid="5164" user="woodpeck">
     <tag k="description" v="Area STIBM: Mi1"/>
@@ -3220,10 +3220,6 @@
     <tag k="opening_hours" v="Mo-Fr 08:20-12:45,13:35-16:35; Sa 08:20-12:45"/>
     <tag k="wheelchair" v="limited"/>
   </node>
-  <node id="718857124" lat="45.4799926" lon="9.2037127" version="5" timestamp="2019-09-13T09:48:26Z" changeset="74419291" uid="290680" user="wheelmap_visitor">
-    <tag k="amenity" v="drinking_water"/>
-    <tag k="wheelchair" v="yes"/>
-  </node>
   <node id="718857126" lat="45.4707467" lon="9.1842492" version="17" timestamp="2026-06-06T14:57:07Z" changeset="183742369" uid="13697350" user="c674a">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:country" v="IT"/>
@@ -5070,7 +5066,7 @@
     <tag k="website" v="http://www.ristorantealdesiderio.it/"/>
     <tag k="wheelchair" v="limited"/>
   </node>
-  <node id="1598193837" lat="45.4762066" lon="9.1945741" version="10" timestamp="2022-09-06T14:34:05Z" changeset="125862176" uid="16642036" user="Thalab12">
+  <node id="1598193837" lat="45.4762066" lon="9.1945741" version="10" timestamp="2022-09-06T14:34:05Z" changeset="125862176" uid="16642036" user="user_16642036">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:country" v="IT"/>
     <tag k="addr:housenumber" v="1"/>
@@ -5092,7 +5088,7 @@
     <tag k="wikidata" v="Q16507597"/>
     <tag k="wikipedia" v="fr:Consulat général de France à Milan"/>
   </node>
-  <node id="1598193883" lat="45.4751281" lon="9.1941410" version="8" timestamp="2022-09-06T14:34:05Z" changeset="125862176" uid="16642036" user="Thalab12">
+  <node id="1598193883" lat="45.4751281" lon="9.1941410" version="8" timestamp="2022-09-06T14:34:05Z" changeset="125862176" uid="16642036" user="user_16642036">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:country" v="IT"/>
     <tag k="addr:housenumber" v="2"/>
@@ -8977,14 +8973,13 @@
     <tag k="name" v="IBL Banca"/>
     <tag k="wheelchair" v="yes"/>
   </node>
-  <node id="2266246540" lat="45.4543766" lon="9.1630674" version="10" timestamp="2026-01-04T11:38:32Z" changeset="176815102" uid="13840929" user="aa30mom">
+  <node id="2266246540" lat="45.4543766" lon="9.1630674" version="11" timestamp="2026-12-21T17:29:13Z" changeset="193600650" uid="10875409" user="Friendly_Ghost">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:housenumber" v="16"/>
     <tag k="addr:postcode" v="20144"/>
     <tag k="addr:street" v="Via Bergognone Da Fossano"/>
     <tag k="amenity" v="restaurant"/>
     <tag k="cuisine" v="pizza;italian"/>
-    <tag k="description" v="luogo anche per il cibo"/>
     <tag k="email" v="Info@latradizionale.com"/>
     <tag k="fax" v="+390247711952"/>
     <tag k="name" v="La Tradizionale"/>
@@ -11648,7 +11643,7 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="2487295349" lat="45.4641835" lon="9.1918972" version="28" timestamp="2026-04-01T19:54:58Z" changeset="180738666" uid="15543111" user="Peter Maris">
+  <node id="2487295349" lat="45.4641835" lon="9.1918972" version="28" timestamp="2026-04-01T19:54:58Z" changeset="180738666" uid="15543111" user="user_15543111">
     <tag k="artist_name" v="Giuseppe Perego"/>
     <tag k="artwork_type" v="statue"/>
     <tag k="height" v="4.16"/>
@@ -23128,7 +23123,7 @@
     <tag k="check_date" v="2023-04-17"/>
     <tag k="wheelchair" v="yes"/>
   </node>
-  <node id="4184999907" lat="45.4750154" lon="9.1940486" version="6" timestamp="2025-10-18T15:17:08Z" changeset="173455291" uid="13840929" user="aa30mom">
+  <node id="4184999907" lat="45.4750154" lon="9.1940486" version="7" timestamp="2026-12-21T17:29:13Z" changeset="193600650" uid="10875409" user="Friendly_Ghost">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:country" v="IT"/>
     <tag k="addr:housenumber" v="2"/>
@@ -23136,7 +23131,6 @@
     <tag k="addr:street" v="Via Principe Amedeo"/>
     <tag k="amenity" v="restaurant"/>
     <tag k="cuisine" v="italian"/>
-    <tag k="description" v="Un’oasi di piacere nella jungla urbana milanese, ovvero un luogo nato dall’esigenza di mostrare ai nostri clienti tutto ciò che compone un’eccellenza."/>
     <tag k="name" v="NUI City Jungle Cafè"/>
     <tag k="opening_hours" v="07:00-22:00"/>
     <tag k="outdoor_seating" v="yes"/>
@@ -34478,6 +34472,19 @@
     <tag k="office" v="estate_agent"/>
     <tag k="wheelchair" v="limited"/>
   </node>
+  <node id="7177698256" lat="45.5020730" lon="9.1754510" version="5" timestamp="2026-12-20T12:10:23Z" changeset="193538954" uid="24266194" user="MHMD94">
+    <tag k="air_conditioning" v="yes"/>
+    <tag k="amenity" v="bar"/>
+    <tag k="fee" v="no"/>
+    <tag k="indoor_seating" v="yes"/>
+    <tag k="internet_access" v="yes"/>
+    <tag k="laptop" v="yes"/>
+    <tag k="name" v="Le Bistrot Cafè"/>
+    <tag k="opening_hours" v="Mo-Su 08:00-20:00"/>
+    <tag k="outdoor_seating" v="yes"/>
+    <tag k="power_supply" v="yes"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
   <node id="7177698262" lat="45.5023199" lon="9.1763833" version="2" timestamp="2026-03-13T18:48:42Z" changeset="179823771" uid="1875845" user="Valerio_Bozzolan">
     <tag k="name" v="Creando"/>
     <tag k="shop" v="clothes"/>
@@ -35110,7 +35117,7 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="yes"/>
   </node>
-  <node id="7988834397" lat="45.4687084" lon="9.2484482" version="2" timestamp="2020-10-09T10:03:07Z" changeset="92227495" uid="330842" user="PJ Hooker">
+  <node id="7988834397" lat="45.4687084" lon="9.2484482" version="2" timestamp="2020-10-09T10:03:07Z" changeset="92227495" uid="330842" user="pjhooker">
     <tag k="access" v="yes"/>
     <tag k="barrier" v="gate"/>
     <tag k="bicycle" v="no"/>
@@ -35119,7 +35126,7 @@
     <tag k="motor_vehicle" v="no"/>
     <tag k="wheelchair" v="limited"/>
   </node>
-  <node id="7988834398" lat="45.4683884" lon="9.2467265" version="2" timestamp="2020-10-09T10:03:07Z" changeset="92227495" uid="330842" user="PJ Hooker">
+  <node id="7988834398" lat="45.4683884" lon="9.2467265" version="2" timestamp="2020-10-09T10:03:07Z" changeset="92227495" uid="330842" user="pjhooker">
     <tag k="access" v="yes"/>
     <tag k="barrier" v="gate"/>
     <tag k="bicycle" v="no"/>
@@ -43610,7 +43617,7 @@
     <tag k="name" v="GustaMi"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="10676012656" lat="45.4441315" lon="9.2139834" version="2" timestamp="2023-03-08T14:45:44Z" changeset="133443882" uid="1989159" user="fabrizio reginato">
+  <node id="10676012656" lat="45.4441315" lon="9.2139834" version="3" timestamp="2026-12-21T17:29:13Z" changeset="193600650" uid="10875409" user="Friendly_Ghost">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:housenumber" v="11"/>
     <tag k="addr:postcode" v="20139"/>
@@ -43619,7 +43626,6 @@
     <tag k="amenity" v="restaurant"/>
     <tag k="brewery" v="yes"/>
     <tag k="cuisine" v="italian;italiana_contaminata"/>
-    <tag k="description" v="Ritrovo per astronauti, adoratori di Bacco e lupi di mare, astenersi astemi, perditempo e alcolisti molesti."/>
     <tag k="email" v="canagliamilano@gmail.com"/>
     <tag k="name" v="Canaglia"/>
     <tag k="phone" v="+39 3313336316"/>
@@ -47283,7 +47289,7 @@
     <tag k="operator" v="Humantec"/>
     <tag k="wheelchair" v="yes"/>
   </node>
-  <node id="11747855284" lat="45.5084422" lon="9.1868945" version="4" timestamp="2026-09-07T05:49:52Z" changeset="188651513" uid="1556219" user="Azerbaïdjan24">
+  <node id="11747855284" lat="45.5084422" lon="9.1868945" version="4" timestamp="2026-09-07T05:49:52Z" changeset="188651513" uid="1556219" user="user_1556219">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:postcode" v="21026"/>
     <tag k="addr:street" v="Piazza Ospedale Maggiore"/>
@@ -48290,7 +48296,7 @@
     <tag k="website" v="https://scomodo.org/"/>
     <tag k="wheelchair" v="yes"/>
   </node>
-  <node id="12040028576" lat="45.5018590" lon="9.2179327" version="5" timestamp="2026-12-14T15:09:27Z" changeset="193287429" uid="1914637" user="a1ca424">
+  <node id="12040028576" lat="45.5018590" lon="9.2179327" version="6" timestamp="2026-12-20T11:12:44Z" changeset="193536637" uid="24266194" user="MHMD94">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:housenumber" v="22"/>
     <tag k="addr:postcode" v="20125"/>
@@ -48299,6 +48305,7 @@
     <tag k="amenity" v="social_centre"/>
     <tag k="brand" v="Scomodo"/>
     <tag k="contact:instagram" v="laredazionemilano"/>
+    <tag k="dog" v="yes"/>
     <tag k="drinking_water" v="yes"/>
     <tag k="indoor_seating" v="yes"/>
     <tag k="internet_access" v="wlan"/>
@@ -49452,7 +49459,7 @@
     <tag k="locked" v="yes"/>
     <tag k="wheelchair" v="yes"/>
   </node>
-  <node id="12542098547" lat="45.5065488" lon="9.1910271" version="1" timestamp="2025-01-29T16:02:34Z" changeset="161903436" uid="717233" user="jacopofar">
+  <node id="12542098547" lat="45.5065484" lon="9.1910238" version="2" timestamp="2026-12-21T17:44:19Z" changeset="193601362" uid="10893865" user="Emanuele Lorenzo Corti">
     <tag k="barrier" v="gate"/>
     <tag k="foot" v="yes"/>
     <tag k="locked" v="yes"/>
@@ -54577,25 +54584,6 @@
     <tag k="entrance" v="emergency"/>
     <tag k="wheelchair" v="yes"/>
   </node>
-  <node id="14299421118" lat="45.5027104" lon="9.1642178" version="6" timestamp="2026-11-01T13:54:26Z" changeset="191320505" uid="616774" user="mueschel">
-    <tag k="addr:city" v="Milan"/>
-    <tag k="addr:street" v="Via Emilio Broglio, 3, 20158 Milano MI"/>
-    <tag k="amenity" v="cafe"/>
-    <tag k="dog" v="yes"/>
-    <tag k="drinking_water" v="no"/>
-    <tag k="fee" v="no"/>
-    <tag k="indoor_seating" v="yes"/>
-    <tag k="internet_access" v="wlan"/>
-    <tag k="internet_access:fee" v="no"/>
-    <tag k="internet_access:password" v="yes"/>
-    <tag k="laptop" v="restricted"/>
-    <tag k="outdoor_seating" v="yes"/>
-    <tag k="power_supply" v="yes"/>
-    <tag k="smoking" v="yes"/>
-    <tag k="toilets" v="yes"/>
-    <tag k="toilets:wheelchair" v="yes"/>
-    <tag k="wheelchair" v="designated"/>
-  </node>
   <node id="14305785495" lat="45.4761311" lon="9.2320496" version="2" timestamp="2026-11-17T16:21:10Z" changeset="192087504" uid="15264988" user="nicola_yubo">
     <tag k="addr:floor" v="G"/>
     <tag k="door" v="sliding"/>
@@ -54879,6 +54867,15 @@
     <tag k="beauty" v="nails"/>
     <tag k="name" v="ifashion"/>
     <tag k="shop" v="beauty"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="14508369029" lat="45.4614494" lon="9.2070596" version="5" timestamp="2026-12-21T12:34:52Z" changeset="193586357" uid="18266291" user="nicola_alle">
+    <tag k="air_conditioning" v="yes"/>
+    <tag k="amenity" v="fast_food"/>
+    <tag k="cuisine" v="pizza"/>
+    <tag k="indoor_seating" v="yes"/>
+    <tag k="name" v="Spontini"/>
+    <tag k="outdoor_seating" v="yes"/>
     <tag k="wheelchair" v="no"/>
   </node>
   <way id="4497311" version="14" timestamp="2026-12-01T21:25:57Z" changeset="192726546" uid="24768488" user="matteo_sm">
