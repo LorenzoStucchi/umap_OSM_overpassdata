@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osm version="0.6" generator="Overpass API via overpass-rust v.0.3.6">
 <note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
-<meta osm_base="2026-12-27T09:54:51Z" areas="2026-12-27T08:21:06Z"/>
+<meta osm_base="2026-12-28T10:48:21Z" areas="2026-12-28T06:09:08Z"/>
 
   <way id="4604822" version="14" timestamp="2022-05-31T13:14:47Z" changeset="121768289" uid="8350372" user="Balaabirami">
     <bounds minlat="45.4522307" minlon="9.1782887" maxlat="45.4522784" maxlon="9.1782979"/>
@@ -232665,6 +232665,50 @@
     <nd ref="14508934657" lat="45.5168159" lon="9.1146921"/>
     <tag k="crossing" v="uncontrolled"/>
     <tag k="crossing:markings" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1598097837" version="1" timestamp="2026-12-28T09:33:18Z" changeset="193910041" uid="23817436" user="PedestrianMapping_AtlasCloak">
+    <bounds minlat="45.4312604" minlon="9.1256584" maxlat="45.4313351" maxlon="9.1257203"/>
+    <nd ref="14527904731" lat="45.4313351" lon="9.1256584"/>
+    <nd ref="14527904739" lat="45.4313202" lon="9.1256708"/>
+    <nd ref="14527904732" lat="45.4312604" lon="9.1257203"/>
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1598097839" version="1" timestamp="2026-12-28T09:33:18Z" changeset="193910041" uid="23817436" user="PedestrianMapping_AtlasCloak">
+    <bounds minlat="45.4311254" minlon="9.1257732" maxlat="45.4311854" maxlon="9.1258033"/>
+    <nd ref="14527897996" lat="45.4311854" lon="9.1257732"/>
+    <nd ref="14527904740" lat="45.4311440" lon="9.1257940"/>
+    <nd ref="14527904734" lat="45.4311254" lon="9.1258033"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1598097841" version="1" timestamp="2026-12-28T09:33:18Z" changeset="193910041" uid="23817436" user="PedestrianMapping_AtlasCloak">
+    <bounds minlat="45.4310146" minlon="9.1258268" maxlat="45.4310786" maxlon="9.1258589"/>
+    <nd ref="14527904733" lat="45.4310786" lon="9.1258268"/>
+    <nd ref="14527904741" lat="45.4310428" lon="9.1258447"/>
+    <nd ref="14527904735" lat="45.4310146" lon="9.1258589"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1598097843" version="1" timestamp="2026-12-28T09:33:18Z" changeset="193910041" uid="23817436" user="PedestrianMapping_AtlasCloak">
+    <bounds minlat="45.4308602" minlon="9.1258928" maxlat="45.4309469" maxlon="9.1259362"/>
+    <nd ref="14527904736" lat="45.4309469" lon="9.1258928"/>
+    <nd ref="14527904742" lat="45.4309087" lon="9.1259119"/>
+    <nd ref="14527904737" lat="45.4308602" lon="9.1259362"/>
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="crossing:signals" v="no"/>
     <tag k="footway" v="crossing"/>
     <tag k="highway" v="footway"/>
   </way>

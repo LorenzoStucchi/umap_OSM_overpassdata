@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<osm version="0.6" generator="Overpass API via overpass-rust v.0.3.6">
+<osm version="0.6" generator="Overpass API via overpass-rust v.0.3.7">
 <note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
-<meta osm_base="2026-12-27T09:49:38Z" areas="2026-12-27T08:21:06Z"/>
+<meta osm_base="2026-12-28T10:46:18Z" areas="2026-12-28T09:38:01Z"/>
 
   <way id="7980051" version="26" timestamp="2022-06-21T12:16:40Z" changeset="122665933" uid="8350372" user="Balaabirami">
     <bounds minlat="45.4675638" minlon="9.1816872" maxlat="45.4678256" maxlon="9.1819163"/>
@@ -155811,12 +155811,14 @@
     <tag k="lit" v="yes"/>
     <tag k="surface" v="asphalt"/>
   </way>
-  <way id="1080284704" version="2" timestamp="2023-01-03T09:21:36Z" changeset="130817693" uid="5479911" user="Pollux17">
+  <way id="1080284704" version="3" timestamp="2026-12-28T09:23:05Z" changeset="193909394" uid="24686024" user="andtheywereroommates">
     <bounds minlat="45.4836614" minlon="9.1549167" maxlat="45.4837999" maxlon="9.1551215"/>
     <nd ref="9901890877" lat="45.4836614" lon="9.1549167"/>
     <nd ref="9901890876" lat="45.4837999" lon="9.1551215"/>
     <tag k="bench" v="yes"/>
+    <tag k="bin" v="yes"/>
     <tag k="bus" v="yes"/>
+    <tag k="check_date:bin" v="2026-12-28"/>
     <tag k="footway" v="sidewalk"/>
     <tag k="highway" v="footway"/>
     <tag k="lit" v="yes"/>
@@ -281691,6 +281693,57 @@
     <tag k="lit" v="yes"/>
     <tag k="smoothness" v="good"/>
     <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1598097822" version="1" timestamp="2026-12-28T09:33:18Z" changeset="193910041" uid="23817436" user="PedestrianMapping_AtlasCloak">
+    <bounds minlat="45.4300767" minlon="9.1238154" maxlat="45.4308888" maxlon="9.1259417"/>
+    <nd ref="14527897997" lat="45.4308476" lon="9.1259417"/>
+    <nd ref="14527897998" lat="45.4308705" lon="9.1258755"/>
+    <nd ref="14527897999" lat="45.4308859" lon="9.1258228"/>
+    <nd ref="14527904738" lat="45.4308888" lon="9.1257800"/>
+    <nd ref="14527898000" lat="45.4308871" lon="9.1257451"/>
+    <nd ref="14527904701" lat="45.4308805" lon="9.1256956"/>
+    <nd ref="14527904702" lat="45.4308700" lon="9.1256468"/>
+    <nd ref="14527904703" lat="45.4308536" lon="9.1256107"/>
+    <nd ref="14527904704" lat="45.4307332" lon="9.1254080"/>
+    <nd ref="14527904705" lat="45.4305123" lon="9.1250509"/>
+    <nd ref="14527904706" lat="45.4304759" lon="9.1249866"/>
+    <nd ref="14527904707" lat="45.4304442" lon="9.1249125"/>
+    <nd ref="14527904743" lat="45.4303285" lon="9.1245739"/>
+    <nd ref="14527904708" lat="45.4302900" lon="9.1244612"/>
+    <nd ref="14527897982" lat="45.4300767" lon="9.1238154"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1598097835" version="1" timestamp="2026-12-28T09:33:18Z" changeset="193910041" uid="23817436" user="PedestrianMapping_AtlasCloak">
+    <bounds minlat="45.4304543" minlon="9.1244540" maxlat="45.4313424" maxlon="9.1256526"/>
+    <nd ref="14527904727" lat="45.4304543" lon="9.1244540"/>
+    <nd ref="14527897987" lat="45.4304644" lon="9.1244999"/>
+    <nd ref="14527897988" lat="45.4305255" lon="9.1246907"/>
+    <nd ref="14527897989" lat="45.4305932" lon="9.1248440"/>
+    <nd ref="14527897990" lat="45.4306896" lon="9.1250120"/>
+    <nd ref="14527897991" lat="45.4308943" lon="9.1253426"/>
+    <nd ref="14527897992" lat="45.4310141" lon="9.1254798"/>
+    <nd ref="14527904729" lat="45.4310810" lon="9.1255315"/>
+    <nd ref="14527897993" lat="45.4311490" lon="9.1255770"/>
+    <nd ref="14527904730" lat="45.4312013" lon="9.1256073"/>
+    <nd ref="14527897994" lat="45.4312734" lon="9.1256369"/>
+    <nd ref="14527897995" lat="45.4313424" lon="9.1256526"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1598097836" version="1" timestamp="2026-12-28T09:33:18Z" changeset="193910041" uid="23817436" user="PedestrianMapping_AtlasCloak">
+    <bounds minlat="45.4313351" minlon="9.1256526" maxlat="45.4313424" maxlon="9.1256584"/>
+    <nd ref="14527897995" lat="45.4313424" lon="9.1256526"/>
+    <nd ref="14527904731" lat="45.4313351" lon="9.1256584"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1598097844" version="1" timestamp="2026-12-28T09:33:18Z" changeset="193910041" uid="23817436" user="PedestrianMapping_AtlasCloak">
+    <bounds minlat="45.4308476" minlon="9.1259362" maxlat="45.4308602" maxlon="9.1259417"/>
+    <nd ref="14527904737" lat="45.4308602" lon="9.1259362"/>
+    <nd ref="14527897997" lat="45.4308476" lon="9.1259417"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
   </way>
 
 </osm>
