@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<osm version="0.6" generator="Overpass API via overpass-rust v.0.3.7">
+<osm version="0.6" generator="Overpass API via overpass-rust v.0.5.0">
 <note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
-<meta osm_base="2026-12-28T10:56:21Z" areas="2026-12-28T09:38:01Z"/>
+<meta osm_base="2026-12-30T10:26:21Z" areas="2026-12-30T10:26:21Z"/>
 
   <node id="21226369" lat="45.4684048" lon="9.1755230" version="25" timestamp="2026-09-28T22:55:57Z" changeset="189701847" uid="5164" user="woodpeck">
     <tag k="description" v="Area STIBM: Mi1"/>
@@ -57,7 +57,7 @@
     <tag k="wheelchair" v="yes"/>
     <tag k="wikidata" v="Q107289743"/>
   </node>
-  <node id="30049024" lat="45.5128894" lon="9.2141883" version="17" timestamp="2026-09-28T22:56:06Z" changeset="189701847" uid="5164" user="woodpeck">
+  <node id="30049024" lat="45.5128894" lon="9.2141883" version="18" timestamp="2026-12-28T16:24:01Z" changeset="193933136" uid="22010039" user="Alxskt">
     <tag k="description" v="Area STIBM: Mi1"/>
     <tag k="internet_access" v="wlan"/>
     <tag k="name" v="Milano Greco Pirelli"/>
@@ -68,20 +68,23 @@
     <tag k="platforms" v="10"/>
     <tag k="public_transport" v="station"/>
     <tag k="railway" v="station"/>
+    <tag k="train" v="yes"/>
     <tag k="wheelchair" v="yes"/>
     <tag k="wikidata" v="Q801183"/>
     <tag k="wikipedia" v="it:Stazione di Milano Greco Pirelli"/>
   </node>
-  <node id="169701311" lat="45.4854753" lon="9.2376864" version="21" timestamp="2026-09-28T22:55:59Z" changeset="189701847" uid="5164" user="woodpeck">
+  <node id="169701311" lat="45.4854753" lon="9.2376864" version="22" timestamp="2026-12-28T16:24:01Z" changeset="193933136" uid="22010039" user="Alxskt">
     <tag k="description" v="Area STIBM: Mi1"/>
     <tag k="name" v="Milano Lambrate"/>
     <tag k="network" v="STIBM"/>
+    <tag k="network:wikidata" v="Q65125405"/>
     <tag k="operator" v="Rete Ferroviaria Italiana"/>
     <tag k="operator:short" v="RFI"/>
     <tag k="operator:wikidata" v="Q1060049"/>
     <tag k="platforms" v="12"/>
     <tag k="public_transport" v="station"/>
     <tag k="railway" v="station"/>
+    <tag k="train" v="yes"/>
     <tag k="wheelchair" v="yes"/>
     <tag k="wikidata" v="Q801184"/>
     <tag k="wikimedia_commons" v="Category:Milano Lambrate train station"/>
@@ -3936,10 +3939,10 @@
     <tag k="entrance" v="main"/>
     <tag k="wheelchair" v="limited"/>
   </node>
-  <node id="1309304539" lat="45.4636704" lon="9.1889513" version="4" timestamp="2023-09-07T19:23:54Z" changeset="140954987" uid="17454105" user="ArnaudDvs">
+  <node id="1309304539" lat="45.4636704" lon="9.1889513" version="5" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Duomo"/>
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="no"/>
+    <tag k="wheelchair" v="yes"/>
   </node>
   <node id="1313232448" lat="45.5151188" lon="9.2124205" version="14" timestamp="2024-05-13T10:48:10Z" changeset="151260949" uid="20152820" user="Fede Z">
     <tag k="addr:city" v="Milano"/>
@@ -4784,6 +4787,26 @@
     <tag k="outdoor_seating" v="yes"/>
     <tag k="wheelchair" v="yes"/>
   </node>
+  <node id="1523184167" lat="45.5173908" lon="9.2259714" version="5" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Villa San Giovanni"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1523184171" lat="45.5175811" lon="9.2260305" version="4" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Villa San Giovanni"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="1523184173" lat="45.5173107" lon="9.2262263" version="4" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Villa San Giovanni"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1523184183" lat="45.5175455" lon="9.2262953" version="4" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Villa San Giovanni"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="1523199185" lat="45.4899257" lon="9.2012455" version="4" timestamp="2023-04-11T16:13:10Z" changeset="134781726" uid="3396014" user="Moncecchi Daniele">
     <tag k="name" v="Sondrio"/>
     <tag k="railway" v="subway_entrance"/>
@@ -4801,6 +4824,11 @@
     <tag k="wheelchair" v="no"/>
   </node>
   <node id="1523205690" lat="45.4763302" lon="9.2070792" version="7" timestamp="2023-05-27T14:18:57Z" changeset="136626605" uid="3396014" user="Moncecchi Daniele">
+    <tag k="name" v="Milano Porta Venezia"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1523205691" lat="45.4764212" lon="9.2068368" version="7" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Milano Porta Venezia"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
@@ -5170,6 +5198,11 @@
     <tag k="railway" v="train_station_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
+  <node id="1606676493" lat="45.4761349" lon="9.2068749" version="8" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Porta Venezia"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
   <node id="1606676496" lat="45.4762392" lon="9.2066571" version="4" timestamp="2026-06-18T08:38:35Z" changeset="184260143" uid="23629183" user="Fla13">
     <tag k="name" v="Porta Venezia"/>
     <tag k="railway" v="subway_entrance"/>
@@ -5203,10 +5236,15 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="1611026366" lat="45.4657092" lon="9.1860760" version="6" timestamp="2024-05-10T09:27:00Z" changeset="151134961" uid="5666811" user="DrWaluigi">
+  <node id="1611026364" lat="45.4655421" lon="9.1867883" version="4" timestamp="2026-12-28T12:53:27Z" changeset="193921242" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Cordusio"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1611026366" lat="45.4657092" lon="9.1860760" version="7" timestamp="2026-12-28T12:53:27Z" changeset="193921242" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Cordusio"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="yes"/>
   </node>
   <node id="1611026378" lat="45.4661865" lon="9.1501147" version="6" timestamp="2025-11-21T17:38:05Z" changeset="174959108" uid="13697350" user="c674a">
     <tag k="name" v="De Angeli"/>
@@ -5215,6 +5253,12 @@
   </node>
   <node id="1611026380" lat="45.4666375" lon="9.1504223" version="6" timestamp="2023-05-30T10:44:05Z" changeset="136739004" uid="3396014" user="Moncecchi Daniele">
     <tag k="name" v="De Angeli"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1611026404" lat="45.4677979" lon="9.1820376" version="6" timestamp="2026-12-28T13:55:44Z" changeset="193924443" uid="14139518" user="Nicolas Buzzella">
+    <tag k="fixme" v="Position estimated"/>
+    <tag k="name" v="Cairoli"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
@@ -5232,7 +5276,17 @@
     <tag k="tactile_paving" v="yes"/>
     <tag k="wheelchair" v="no"/>
   </node>
+  <node id="1611026500" lat="45.4716462" lon="9.2023949" version="5" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Palestro"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="1611026515" lat="45.4717617" lon="9.2021805" version="5" timestamp="2024-06-21T22:11:00Z" changeset="153010380" uid="10373566" user="Lenin_ETH">
+    <tag k="name" v="Palestro"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1611026517" lat="45.4718876" lon="9.2026562" version="5" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Palestro"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
@@ -5243,6 +5297,11 @@
     <tag k="wheelchair" v="no"/>
   </node>
   <node id="1611026523" lat="45.4721104" lon="9.2022162" version="4" timestamp="2025-07-15T09:40:21Z" changeset="168954965" uid="290680" user="wheelmap_visitor">
+    <tag k="name" v="Palestro"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1611026526" lat="45.4721731" lon="9.2025705" version="4" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Palestro"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
@@ -5271,10 +5330,10 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="1611026619" lat="45.4799908" lon="9.2104526" version="6" timestamp="2023-11-04T15:14:14Z" changeset="143618408" uid="1875845" user="Valerio_Bozzolan">
+  <node id="1611026619" lat="45.4799908" lon="9.2104526" version="7" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Lima"/>
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="no"/>
+    <tag k="wheelchair" v="yes"/>
   </node>
   <node id="1611026641" lat="45.4801303" lon="9.2105973" version="7" timestamp="2023-10-23T07:43:33Z" changeset="143003644" uid="2052228" user="kauevestena">
     <tag k="name" v="Lima"/>
@@ -5296,10 +5355,10 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="1611026645" lat="45.4805072" lon="9.2112950" version="4" timestamp="2023-05-26T15:34:38Z" changeset="136593636" uid="3396014" user="Moncecchi Daniele">
+  <node id="1611026645" lat="45.4805072" lon="9.2112950" version="5" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Lima"/>
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="yes"/>
+    <tag k="wheelchair" v="no"/>
   </node>
   <node id="1611026647" lat="45.4805091" lon="9.2109654" version="5" timestamp="2023-07-14T16:17:53Z" changeset="138514843" uid="3396014" user="Moncecchi Daniele">
     <tag k="name" v="Lima"/>
@@ -5328,13 +5387,13 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="1611026674" lat="45.4840977" lon="9.2149640" version="5" timestamp="2025-11-15T16:44:07Z" changeset="174695217" uid="18069" user="Claudius Henrichs">
+  <node id="1611026674" lat="45.4840977" lon="9.2149640" version="6" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="yes"/>
+    <tag k="wheelchair" v="no"/>
   </node>
-  <node id="1611026679" lat="45.4842343" lon="9.2150988" version="7" timestamp="2025-11-15T16:44:07Z" changeset="174695217" uid="18069" user="Claudius Henrichs">
+  <node id="1611026679" lat="45.4842343" lon="9.2150988" version="8" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="yes"/>
+    <tag k="wheelchair" v="no"/>
   </node>
   <node id="1611026681" lat="45.4842869" lon="9.2145340" version="6" timestamp="2026-04-04T18:43:38Z" changeset="180867974" uid="23629183" user="Fla13">
     <tag k="railway" v="subway_entrance"/>
@@ -5344,9 +5403,9 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="1611026686" lat="45.4845159" lon="9.2155256" version="7" timestamp="2025-11-15T16:44:07Z" changeset="174695217" uid="18069" user="Claudius Henrichs">
+  <node id="1611026686" lat="45.4845159" lon="9.2155256" version="8" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="yes"/>
+    <tag k="wheelchair" v="no"/>
   </node>
   <node id="1611026688" lat="45.4856247" lon="9.2166881" version="7" timestamp="2025-11-15T16:44:07Z" changeset="174695217" uid="18069" user="Claudius Henrichs">
     <tag k="railway" v="subway_entrance"/>
@@ -5375,6 +5434,10 @@
     <tag k="wheelchair" v="no"/>
   </node>
   <node id="1611026718" lat="45.4863959" lon="9.2161687" version="5" timestamp="2026-04-04T18:24:36Z" changeset="180867974" uid="23629183" user="Fla13">
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1611026720" lat="45.4865212" lon="9.2175361" version="6" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
@@ -5660,6 +5723,16 @@
     <tag k="bicycle" v="no"/>
     <tag k="name" v="Garibaldi FS"/>
     <tag k="railway" v="train_station_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1678538853" lat="45.4747996" lon="9.2104760" version="7" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Milano Porta Venezia"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1678538861" lat="45.4748274" lon="9.2107195" version="6" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Milano Porta Venezia"/>
+    <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
   <node id="1678582972" lat="45.4648833" lon="9.1930906" version="12" timestamp="2026-09-09T10:30:22Z" changeset="188765550" uid="22858586" user="paf_veglia">
@@ -7381,6 +7454,11 @@
     <tag k="smoking" v="outside"/>
     <tag k="wheelchair" v="yes"/>
   </node>
+  <node id="1931895463" lat="45.4676989" lon="9.1766363" version="5" timestamp="2026-12-28T13:55:44Z" changeset="193924443" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Cadorna FN"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="1931895482" lat="45.4723269" lon="9.1829622" version="7" timestamp="2025-10-23T08:57:46Z" changeset="173662619" uid="13840929" user="aa30mom">
     <tag k="name" v="Lanza"/>
     <tag k="railway" v="subway_entrance"/>
@@ -7716,9 +7794,9 @@
     <tag k="ref" v="38654"/>
     <tag k="wheelchair" v="yes"/>
   </node>
-  <node id="2012048112" lat="45.4865880" lon="9.2163629" version="6" timestamp="2026-05-25T23:58:16Z" changeset="183181023" uid="23724596" user="ChimpanBC">
+  <node id="2012048112" lat="45.4865880" lon="9.2163629" version="7" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="yes"/>
+    <tag k="wheelchair" v="no"/>
   </node>
   <node id="2016985973" lat="45.4784853" lon="9.2000762" version="3" timestamp="2018-07-31T09:11:03Z" changeset="61221374" uid="92387" user="SimonPoole">
     <tag k="addr:city" v="Milano"/>
@@ -8608,6 +8686,11 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
+  <node id="2168030929" lat="45.4647676" lon="9.1910589" version="6" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Duomo"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="2168869456" lat="45.4835275" lon="9.2138213" version="9" timestamp="2025-10-13T11:16:07Z" changeset="173222059" uid="22525435" user="btcitnet">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:housenumber" v="63"/>
@@ -9279,15 +9362,25 @@
     <tag k="website" v="https://www.farmaciamissori.it/"/>
     <tag k="wheelchair" v="no"/>
   </node>
+  <node id="2332379857" lat="45.4712881" lon="9.2019991" version="4" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Palestro"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="2332379859" lat="45.4713575" lon="9.2017894" version="3" timestamp="2026-04-25T13:29:36Z" changeset="181806589" uid="23724596" user="ChimpanBC">
     <tag k="name" v="Palestro"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="2332379866" lat="45.4715368" lon="9.2019831" version="5" timestamp="2026-04-25T13:30:13Z" changeset="181806589" uid="23724596" user="ChimpanBC">
+  <node id="2332379864" lat="45.4714156" lon="9.2021403" version="3" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Palestro"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="2332379866" lat="45.4715368" lon="9.2019831" version="6" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Palestro"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="yes"/>
   </node>
   <node id="2334186681" lat="45.4435764" lon="9.2141526" version="4" timestamp="2025-11-02T11:35:04Z" changeset="174098197" uid="13840929" user="aa30mom">
     <tag k="addr:street" v="Piazza San Luigi"/>
@@ -9893,15 +9986,20 @@
     <tag k="shop" v="clothes"/>
     <tag k="wheelchair" v="yes"/>
   </node>
+  <node id="2403722345" lat="45.4655599" lon="9.1859318" version="5" timestamp="2026-12-28T12:53:27Z" changeset="193921242" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Cordusio"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="2403722377" lat="45.4679917" lon="9.1815366" version="4" timestamp="2025-07-15T09:39:21Z" changeset="168954876" uid="290680" user="wheelmap_visitor">
     <tag k="name" v="Cairoli"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="2403722404" lat="45.4686854" lon="9.1826155" version="4" timestamp="2025-02-28T14:30:27Z" changeset="163055196" uid="8772934" user="mapperich">
+  <node id="2403722404" lat="45.4686854" lon="9.1826155" version="5" timestamp="2026-12-28T13:55:44Z" changeset="193924443" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Cairoli"/>
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="no"/>
+    <tag k="wheelchair" v="yes"/>
   </node>
   <node id="2406983948" lat="45.4677665" lon="9.1760661" version="10" timestamp="2026-02-14T14:48:24Z" changeset="178547310" uid="89897" user="airon90">
     <tag k="addr:city" v="Milano"/>
@@ -11644,12 +11742,22 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
+  <node id="2486744267" lat="45.4675820" lon="9.1771840" version="6" timestamp="2026-12-28T13:55:44Z" changeset="193924443" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Cadorna FN"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="2486744272" lat="45.4676773" lon="9.1752992" version="4" timestamp="2024-05-18T10:43:21Z" changeset="151487508" uid="1875845" user="Valerio_Bozzolan">
     <tag k="name" v="Cadorna FN"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
   <node id="2486744296" lat="45.4679540" lon="9.1764844" version="7" timestamp="2026-01-30T10:24:26Z" changeset="177883399" uid="23629183" user="Fla13">
+    <tag k="name" v="Cadorna FN"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="2486744304" lat="45.4680433" lon="9.1755755" version="5" timestamp="2026-12-28T13:55:44Z" changeset="193924443" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Cadorna FN"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
@@ -13446,6 +13554,11 @@
     <tag k="wheelchair" v="yes"/>
   </node>
   <node id="2749532234" lat="45.4838065" lon="9.2146150" version="6" timestamp="2025-11-15T16:44:07Z" changeset="174695217" uid="18069" user="Claudius Henrichs">
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="2752248155" lat="45.4744397" lon="9.2109412" version="6" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Milano Porta Venezia"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
@@ -28474,6 +28587,11 @@
     <tag k="entrance" v="main"/>
     <tag k="wheelchair" v="yes"/>
   </node>
+  <node id="5132911113" lat="45.4751950" lon="9.2096370" version="5" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Milano Porta Venezia"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="5132911538" lat="45.4750261" lon="9.2085548" version="3" timestamp="2026-04-09T15:18:04Z" changeset="181103251" uid="23724596" user="ChimpanBC">
     <tag k="craft" v="shoemaker"/>
     <tag k="name" v="Tutto per la Scarpa"/>
@@ -30885,10 +31003,10 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="5694558564" lat="45.4911549" lon="9.2183631" version="5" timestamp="2026-02-18T23:48:16Z" changeset="178747471" uid="23629183" user="Fla13">
+  <node id="5694558564" lat="45.4911549" lon="9.2183631" version="6" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Pasteur"/>
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="no"/>
+    <tag k="wheelchair" v="yes"/>
   </node>
   <node id="5695173923" lat="45.4943979" lon="9.2163609" version="2" timestamp="2019-03-27T11:53:45Z" changeset="68583514" uid="9451067" user="b-jazz-bot">
     <tag k="addr:city" v="Milano"/>
@@ -33323,6 +33441,16 @@
     <tag k="material" v="metal"/>
     <tag k="motor_vehicle" v="private"/>
     <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="6452588919" lat="45.4681780" lon="9.1758432" version="4" timestamp="2026-12-28T13:55:44Z" changeset="193924443" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Cadorna FN"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="6452588920" lat="45.4682222" lon="9.1759501" version="5" timestamp="2026-12-28T13:55:44Z" changeset="193924443" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Cadorna FN"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
   </node>
   <node id="6454512274" lat="45.4676652" lon="9.1793295" version="3" timestamp="2025-11-11T17:40:27Z" changeset="174522827" uid="22891821" user="VLD298">
     <tag k="crossing" v="traffic_signals"/>
@@ -36507,6 +36635,11 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
+  <node id="8938964153" lat="45.4748401" lon="9.2048053" version="5" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="P.ta Venezia"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="8938964158" lat="45.4747536" lon="9.2047272" version="5" timestamp="2024-10-04T15:41:14Z" changeset="157467305" uid="10373566" user="Lenin_ETH">
     <tag k="name" v="P.ta Venezia"/>
     <tag k="railway" v="subway_entrance"/>
@@ -37952,6 +38085,11 @@
     <tag k="shop" v="clothes"/>
     <tag k="wheelchair" v="limited"/>
   </node>
+  <node id="9346355887" lat="45.4647660" lon="9.1924748" version="5" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Duomo"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="9346358141" lat="45.4646007" lon="9.1910693" version="4" timestamp="2023-05-30T09:59:08Z" changeset="136736831" uid="3396014" user="Moncecchi Daniele">
     <tag k="name" v="Duomo"/>
     <tag k="railway" v="subway_entrance"/>
@@ -37967,15 +38105,20 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
+  <node id="9346381611" lat="45.4636114" lon="9.1882767" version="4" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Duomo"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="9346381614" lat="45.4635736" lon="9.1884137" version="4" timestamp="2025-02-27T16:40:53Z" changeset="163020404" uid="8772934" user="mapperich">
     <tag k="name" v="Duomo"/>
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="9346395717" lat="45.4636714" lon="9.1886805" version="4" timestamp="2023-07-25T10:45:54Z" changeset="138982017" uid="19266080" user="frlrt">
+  <node id="9346395717" lat="45.4636714" lon="9.1886805" version="5" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
     <tag k="name" v="Duomo"/>
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="yes"/>
+    <tag k="wheelchair" v="no"/>
   </node>
   <node id="9346398995" lat="45.4639361" lon="9.1893055" version="3" timestamp="2023-09-07T19:22:55Z" changeset="140954987" uid="17454105" user="ArnaudDvs">
     <tag k="name" v="Duomo"/>
@@ -38032,11 +38175,36 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="9352705756" lat="45.4667045" lon="9.1972783" version="4" timestamp="2026-02-24T15:41:01Z" changeset="178995528" uid="17855542" user="giadamantione">
+  <node id="9352676144" lat="45.4638820" lon="9.1882835" version="4" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Duomo"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="9352676146" lat="45.4638948" lon="9.1884723" version="4" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Duomo"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="9352703639" lat="45.4647691" lon="9.1890685" version="3" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Duomo"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="9352703644" lat="45.4647703" lon="9.1887545" version="4" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Duomo"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="9352703647" lat="45.4647749" lon="9.1897445" version="4" timestamp="2026-12-28T12:43:10Z" changeset="193920800" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Duomo"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="9352705756" lat="45.4667045" lon="9.1972783" version="5" timestamp="2026-12-28T12:36:54Z" changeset="193920448" uid="14139518" user="Nicolas Buzzella">
     <tag k="alt_name" v="Metropolitana Linea 4"/>
     <tag k="name" v="San Babila"/>
     <tag k="railway" v="subway_entrance"/>
-    <tag k="wheelchair" v="no"/>
+    <tag k="wheelchair" v="yes"/>
   </node>
   <node id="9352705761" lat="45.4663889" lon="9.1978639" version="6" timestamp="2026-02-24T15:41:01Z" changeset="178995528" uid="17855542" user="giadamantione">
     <tag k="alt_name" v="Metropolitana Linea 4"/>
@@ -39930,7 +40098,7 @@
     <tag k="wikidata" v="Q3970115"/>
     <tag k="wikipedia" v="it:Stazione di Milano Bruzzano Parco Nord"/>
   </node>
-  <node id="9635608905" lat="45.4335948" lon="9.2386007" version="8" timestamp="2026-09-28T22:56:10Z" changeset="189701847" uid="5164" user="woodpeck">
+  <node id="9635608905" lat="45.4335948" lon="9.2386007" version="9" timestamp="2026-12-28T16:24:01Z" changeset="193933136" uid="22010039" user="Alxskt">
     <tag k="description" v="Area STIBM: Mi1"/>
     <tag k="distance" v="9.586"/>
     <tag k="name" v="Milano Rogoredo"/>
@@ -39943,6 +40111,7 @@
     <tag k="public_transport" v="station"/>
     <tag k="railway" v="station"/>
     <tag k="toilets:wheelchair" v="yes"/>
+    <tag k="train" v="yes"/>
     <tag k="wheelchair" v="yes"/>
     <tag k="wikidata" v="Q801189"/>
     <tag k="wikimedia_commons" v="Category:Milano Rogoredo train station"/>
@@ -44390,6 +44559,11 @@
     <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
+  <node id="10931656607" lat="45.4744529" lon="9.2109525" version="2" timestamp="2026-12-28T12:30:27Z" changeset="193920166" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Milano Porta Venezia"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <node id="10931657105" lat="45.4660635" lon="9.1974456" version="2" timestamp="2024-01-29T09:43:30Z" changeset="146813336" uid="290680" user="wheelmap_visitor">
     <tag k="comment:it" v="Scale che portano al negozio e passando tramite di esso alla metropolitana"/>
     <tag k="name" v="San Babila"/>
@@ -44416,6 +44590,16 @@
     <tag k="ref:vatin" v="IT07602600962"/>
     <tag k="smoking" v="outside"/>
     <tag k="source" v="survey"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="10939571650" lat="45.4677208" lon="9.1766521" version="3" timestamp="2026-12-28T13:55:44Z" changeset="193924443" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Cadorna FN"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="10939571654" lat="45.4677095" lon="9.1766430" version="3" timestamp="2026-12-28T13:55:44Z" changeset="193924443" uid="14139518" user="Nicolas Buzzella">
+    <tag k="name" v="Cadorna FN"/>
+    <tag k="railway" v="subway_entrance"/>
     <tag k="wheelchair" v="no"/>
   </node>
   <node id="10940031392" lat="45.4365792" lon="9.1683245" version="1" timestamp="2023-05-30T14:20:29Z" changeset="136749428" uid="3396014" user="Moncecchi Daniele">
@@ -48780,17 +48964,18 @@
     <tag k="shop" v="leather"/>
     <tag k="wheelchair" v="no"/>
   </node>
-  <node id="12301625501" lat="45.5225712" lon="9.1574010" version="6" timestamp="2026-10-17T22:34:11Z" changeset="190672588" uid="23926999" user="PrUsT2">
+  <node id="12301625501" lat="45.5225712" lon="9.1574010" version="7" timestamp="2026-12-29T14:37:40Z" changeset="193980811" uid="23926999" user="PrUsT2">
     <tag k="addr:housenumber" v="66"/>
     <tag k="addr:postcode" v="20161"/>
     <tag k="addr:street" v="Via Alessandro Litta Modignani"/>
     <tag k="air_conditioning" v="no"/>
     <tag k="amenity" v="pub"/>
-    <tag k="check_date" v="2026-10-17"/>
+    <tag k="check_date" v="2026-12-29"/>
     <tag k="check_date:opening_hours" v="2026-10-17"/>
     <tag k="email" v="villavegansquat@inventati.org"/>
     <tag k="level" v="0"/>
     <tag k="name" v="Villa Occupata"/>
+    <tag k="old_name" v="Villa Vegan"/>
     <tag k="opening_hours" v="24/7"/>
     <tag k="payment:credit_cards" v="no"/>
     <tag k="payment:debit_cards" v="no"/>
@@ -51433,6 +51618,18 @@
     <tag k="tourism" v="guest_house"/>
     <tag k="website" v="https://camaggiolina.it/"/>
     <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="13171709203" lat="45.4680532" lon="9.2254204" version="3" timestamp="2026-12-28T20:24:18Z" changeset="193944152" uid="22919632" user="matteobott">
+    <tag k="access" v="yes"/>
+    <tag k="check_date" v="2025-09-25"/>
+    <tag k="defibrillator:location:it" v="Scendere nella stazione SUSA M4. Oltrepassati i tornelli il DAE è subito visibile. Aggirare la prima rampa di scale."/>
+    <tag k="emergency" v="defibrillator"/>
+    <tag k="image" v="https://openaedmap.org/api/v1/photos/view/VWva8B7s_kV9gFfGtu0RnQ.webp"/>
+    <tag k="image:license" v="CC0"/>
+    <tag k="indoor" v="yes"/>
+    <tag k="level" v="-1"/>
+    <tag k="survey:date" v="2026-12-28"/>
+    <tag k="wheelchair" v="designated"/>
   </node>
   <node id="13183582177" lat="45.4799889" lon="9.2289098" version="5" timestamp="2026-03-10T12:53:28Z" changeset="179636867" uid="22919632" user="matteobott">
     <tag k="access" v="yes"/>
@@ -54901,6 +55098,12 @@
     <tag k="outdoor_seating" v="yes"/>
     <tag k="wheelchair" v="no"/>
   </node>
+  <node id="14532113901" lat="45.4863937" lon="9.2160293" version="1" timestamp="2026-12-29T16:09:24Z" changeset="193985912" uid="24863760" user="TechnoAddicted">
+    <tag k="access" v="customers"/>
+    <tag k="amenity" v="toilets"/>
+    <tag k="fee" v="no"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
   <way id="4497311" version="14" timestamp="2026-12-01T21:25:57Z" changeset="192726546" uid="24768488" user="matteo_sm">
     <center lat="45.4684824" lon="9.1567360"/>
     <nd ref="27582760"/>
@@ -57514,7 +57717,7 @@
     <tag k="parking" v="surface"/>
     <tag k="wheelchair" v="yes"/>
   </way>
-  <way id="77613979" version="7" timestamp="2024-10-10T18:32:10Z" changeset="157728673" uid="15541433" user="paulbrunner">
+  <way id="77613979" version="8" timestamp="2026-12-29T14:02:20Z" changeset="193978856" uid="18266291" user="nicola_alle">
     <center lat="45.4896430" lon="9.1911663"/>
     <nd ref="913230223"/>
     <nd ref="3147154941"/>
@@ -57525,13 +57728,25 @@
     <nd ref="913230218"/>
     <nd ref="3147155041"/>
     <nd ref="913230223"/>
+    <tag k="air_conditioning" v="yes"/>
     <tag k="amenity" v="marketplace"/>
     <tag k="building" v="retail"/>
     <tag k="building:levels" v="1"/>
     <tag k="check_date" v="2024-10-10"/>
-    <tag k="name" v="Mercato Comunale"/>
+    <tag k="contact:city" v="Milano"/>
+    <tag k="contact:housenumber" v="7"/>
+    <tag k="contact:instagram" v="https://www.instagram.com/mercatoisola"/>
+    <tag k="contact:linktree" v="https://linktr.ee/mercato.isola"/>
+    <tag k="contact:postcode" v="20124"/>
+    <tag k="contact:street" v="Piazzale Lagosta"/>
+    <tag k="heating" v="yes"/>
+    <tag k="name" v="Mercato Comunale Isola"/>
+    <tag k="opening_hours" v="Mo-Su 08:00-23:00"/>
+    <tag k="operator" v="Sogemi"/>
+    <tag k="power_supply" v="yes"/>
     <tag k="roof:levels" v="0"/>
-    <tag k="website" v="https://www.mercatoisola.it/"/>
+    <tag k="toilets" v="yes"/>
+    <tag k="website" v="https://mercatoisola.com/"/>
     <tag k="wheelchair" v="yes"/>
   </way>
   <way id="95003773" version="16" timestamp="2026-05-21T14:58:40Z" changeset="182980701" uid="11242131" user="ja+">
@@ -59909,22 +60124,6 @@
     <tag k="name" v="Torre Lombardia"/>
     <tag k="start_date" v="2010"/>
     <tag k="tourism" v="attraction"/>
-    <tag k="wheelchair" v="yes"/>
-  </way>
-  <way id="191072310" version="5" timestamp="2026-05-06T13:01:44Z" changeset="182294258" uid="15264988" user="nicola_yubo">
-    <center lat="45.4845930" lon="9.2423682"/>
-    <nd ref="2016567419"/>
-    <nd ref="2016567412"/>
-    <nd ref="2016567408"/>
-    <nd ref="2016567414"/>
-    <nd ref="2016567419"/>
-    <tag k="amenity" v="place_of_worship"/>
-    <tag k="building" v="chapel"/>
-    <tag k="building:levels" v="0"/>
-    <tag k="height" v="3"/>
-    <tag k="name" v="Cappella dei Santi Carlo e Federico Borromeo"/>
-    <tag k="religion" v="christian"/>
-    <tag k="source" v="local knowledge"/>
     <tag k="wheelchair" v="yes"/>
   </way>
   <way id="193860001" version="14" timestamp="2023-05-24T07:15:45Z" changeset="136484382" uid="11220113" user="ivanbranco">
