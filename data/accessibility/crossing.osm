@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osm version="0.6" generator="Overpass API via overpass-rust v.0.5.0">
 <note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
-<meta osm_base="2026-12-31T10:21:06Z" areas="2026-12-31T10:21:06Z"/>
+<meta osm_base="2027-01-01T10:42:25Z" areas="2027-01-01T10:42:25Z"/>
 
   <way id="4604822" version="14" timestamp="2022-05-31T13:14:47Z" changeset="121768289" uid="8350372" user="Balaabirami">
     <bounds minlat="45.4522307" minlon="9.1782887" maxlat="45.4522784" maxlon="9.1782979"/>
@@ -17499,12 +17499,14 @@
     <tag k="surface" v="asphalt"/>
     <tag k="traffic_signals:arrow" v="yes"/>
   </way>
-  <way id="628959609" version="6" timestamp="2026-06-12T05:45:19Z" changeset="183999601" uid="24183589" user="KTibow">
-    <bounds minlat="45.4772940" minlon="9.1750921" maxlat="45.4773814" maxlon="9.1752142"/>
-    <nd ref="13154555243" lat="45.4772940" lon="9.1750921"/>
-    <nd ref="2985942231" lat="45.4773190" lon="9.1751269"/>
-    <nd ref="6451388399" lat="45.4773567" lon="9.1751796"/>
-    <nd ref="6451388401" lat="45.4773814" lon="9.1752142"/>
+  <way id="628959609" version="7" timestamp="2026-12-31T14:44:56Z" changeset="194080061" uid="10893865" user="Emanuele Lorenzo Corti">
+    <bounds minlat="45.4772802" minlon="9.1750750" maxlat="45.4773671" maxlon="9.1752361"/>
+    <nd ref="6451388397" lat="45.4772802" lon="9.1750750"/>
+    <nd ref="14537278484" lat="45.4772957" lon="9.1750970"/>
+    <nd ref="2985942231" lat="45.4773191" lon="9.1751302"/>
+    <nd ref="6451388399" lat="45.4773561" lon="9.1751827"/>
+    <nd ref="14537278487" lat="45.4773670" lon="9.1751983"/>
+    <nd ref="14537278485" lat="45.4773671" lon="9.1752361"/>
     <tag k="crossing" v="traffic_signals"/>
     <tag k="crossing:island" v="no"/>
     <tag k="crossing:markings" v="zebra"/>
@@ -24120,13 +24122,13 @@
     <tag k="surface" v="asphalt"/>
   </way>
   <way id="688105158" version="8" timestamp="2025-09-19T03:53:58Z" changeset="172140268" uid="23065560" user="PedestrianMapping_MapObscura">
-    <bounds minlat="45.4771957" minlon="9.1747784" maxlat="45.4773152" maxlon="9.1749544"/>
+    <bounds minlat="45.4771953" minlon="9.1747784" maxlat="45.4773152" maxlon="9.1749545"/>
     <nd ref="6451403574" lat="45.4773152" lon="9.1747784"/>
     <nd ref="6451403572" lat="45.4772896" lon="9.1748160"/>
     <nd ref="1813533927" lat="45.4772610" lon="9.1748582"/>
     <nd ref="6451403571" lat="45.4772340" lon="9.1748980"/>
     <nd ref="1302759263" lat="45.4772118" lon="9.1749307"/>
-    <nd ref="6451378667" lat="45.4771957" lon="9.1749544"/>
+    <nd ref="6451378667" lat="45.4771953" lon="9.1749545"/>
     <tag k="crossing" v="traffic_signals"/>
     <tag k="crossing:markings" v="zebra"/>
     <tag k="crossing:signals" v="yes"/>
@@ -31213,25 +31215,26 @@
     <tag k="lit" v="yes"/>
     <tag k="surface" v="sett"/>
   </way>
-  <way id="698048443" version="3" timestamp="2024-01-28T16:31:26Z" changeset="146786077" uid="1404750" user="Yiyi_">
-    <bounds minlat="45.4767705" minlon="9.1768623" maxlat="45.4768473" maxlon="9.1769364"/>
+  <way id="698048443" version="4" timestamp="2026-12-31T14:44:56Z" changeset="194080061" uid="10893865" user="Emanuele Lorenzo Corti">
+    <bounds minlat="45.4767713" minlon="9.1768586" maxlat="45.4768473" maxlon="9.1769364"/>
     <nd ref="6555701120" lat="45.4768473" lon="9.1769364"/>
-    <nd ref="6555701109" lat="45.4768348" lon="9.1769248"/>
-    <nd ref="3915124028" lat="45.4768068" lon="9.1768976"/>
-    <nd ref="6555701108" lat="45.4767840" lon="9.1768754"/>
-    <nd ref="9685417546" lat="45.4767705" lon="9.1768623"/>
+    <nd ref="6555701109" lat="45.4768345" lon="9.1769287"/>
+    <nd ref="3915124028" lat="45.4768085" lon="9.1769048"/>
+    <nd ref="6555701108" lat="45.4767826" lon="9.1768808"/>
+    <nd ref="6555701112" lat="45.4767713" lon="9.1768586"/>
     <tag k="crossing" v="uncontrolled"/>
     <tag k="footway" v="crossing"/>
     <tag k="highway" v="footway"/>
     <tag k="surface" v="asphalt"/>
   </way>
-  <way id="698049813" version="4" timestamp="2025-09-19T03:53:58Z" changeset="172140268" uid="23065560" user="PedestrianMapping_MapObscura">
-    <bounds minlat="45.4773814" minlon="9.1750691" maxlat="45.4775008" maxlon="9.1752142"/>
-    <nd ref="6451403566" lat="45.4775008" lon="9.1750691"/>
-    <nd ref="6555728435" lat="45.4774598" lon="9.1751189"/>
-    <nd ref="6555728433" lat="45.4774432" lon="9.1751391"/>
-    <nd ref="6555728434" lat="45.4774102" lon="9.1751792"/>
-    <nd ref="6451388401" lat="45.4773814" lon="9.1752142"/>
+  <way id="698049813" version="5" timestamp="2026-12-31T14:44:56Z" changeset="194080061" uid="10893865" user="Emanuele Lorenzo Corti">
+    <bounds minlat="45.4773670" minlon="9.1750723" maxlat="45.4775030" maxlon="9.1751983"/>
+    <nd ref="6451403566" lat="45.4775030" lon="9.1750723"/>
+    <nd ref="6555728435" lat="45.4774624" lon="9.1751232"/>
+    <nd ref="6555728433" lat="45.4774460" lon="9.1751438"/>
+    <nd ref="6555728434" lat="45.4774217" lon="9.1751744"/>
+    <nd ref="14537278486" lat="45.4774028" lon="9.1751982"/>
+    <nd ref="14537278487" lat="45.4773670" lon="9.1751983"/>
     <tag k="crossing" v="traffic_signals"/>
     <tag k="crossing:markings" v="zebra"/>
     <tag k="crossing:signals" v="yes"/>
@@ -131049,10 +131052,10 @@
     <tag k="loc_ref" v="no"/>
   </way>
   <way id="1062833066" version="6" timestamp="2025-11-11T18:58:18Z" changeset="174526310" uid="22891835" user="VLD299">
-    <bounds minlat="45.4680585" minlon="9.2227615" maxlat="45.4680993" maxlon="9.2228345"/>
-    <nd ref="9763667188" lat="45.4680585" lon="9.2228345"/>
+    <bounds minlat="45.4680572" minlon="9.2227610" maxlat="45.4680989" maxlon="9.2228368"/>
+    <nd ref="9763667188" lat="45.4680572" lon="9.2228368"/>
     <nd ref="2610501040" lat="45.4680794" lon="9.2227970"/>
-    <nd ref="9497978908" lat="45.4680993" lon="9.2227615"/>
+    <nd ref="9497978908" lat="45.4680989" lon="9.2227610"/>
     <tag k="crossing" v="traffic_signals"/>
     <tag k="crossing:markings" v="zebra"/>
     <tag k="crossing:signals" v="yes"/>
@@ -131063,8 +131066,8 @@
     <tag k="surface" v="asphalt"/>
   </way>
   <way id="1062833067" version="5" timestamp="2025-11-11T18:58:18Z" changeset="174526310" uid="22891835" user="VLD299">
-    <bounds minlat="45.4681365" minlon="9.2226878" maxlat="45.4682031" maxlon="9.2227211"/>
-    <nd ref="9497978909" lat="45.4681365" lon="9.2227211"/>
+    <bounds minlat="45.4681348" minlon="9.2226878" maxlat="45.4682031" maxlon="9.2227213"/>
+    <nd ref="9497978909" lat="45.4681348" lon="9.2227213"/>
     <nd ref="2610501109" lat="45.4681674" lon="9.2227056"/>
     <nd ref="9763667189" lat="45.4682031" lon="9.2226878"/>
     <tag k="crossing" v="traffic_signals"/>
@@ -210178,8 +210181,8 @@
     <tag k="traffic_signals:arrow" v="yes"/>
   </way>
   <way id="1431077562" version="2" timestamp="2026-06-12T05:45:19Z" changeset="183999601" uid="24183589" user="KTibow">
-    <bounds minlat="45.4774181" minlon="9.1749383" maxlat="45.4775008" maxlon="9.1750691"/>
-    <nd ref="6451403566" lat="45.4775008" lon="9.1750691"/>
+    <bounds minlat="45.4774181" minlon="9.1749383" maxlat="45.4775030" maxlon="9.1750723"/>
+    <nd ref="6451403566" lat="45.4775030" lon="9.1750723"/>
     <nd ref="6451406813" lat="45.4774676" lon="9.1750172"/>
     <nd ref="3915124030" lat="45.4774270" lon="9.1749536"/>
     <nd ref="13154555242" lat="45.4774181" lon="9.1749383"/>
@@ -210194,12 +210197,12 @@
     <tag k="traffic_signals:arrow" v="yes"/>
   </way>
   <way id="1431077564" version="2" timestamp="2026-06-12T05:45:19Z" changeset="183999601" uid="24183589" user="KTibow">
-    <bounds minlat="45.4771957" minlon="9.1749544" maxlat="45.4772867" maxlon="9.1750818"/>
-    <nd ref="6451378667" lat="45.4771957" lon="9.1749544"/>
-    <nd ref="6451388398" lat="45.4772148" lon="9.1749812"/>
-    <nd ref="7143746544" lat="45.4772252" lon="9.1749957"/>
-    <nd ref="1813533940" lat="45.4772527" lon="9.1750341"/>
-    <nd ref="6451388397" lat="45.4772867" lon="9.1750818"/>
+    <bounds minlat="45.4771953" minlon="9.1749545" maxlat="45.4772802" maxlon="9.1750750"/>
+    <nd ref="6451378667" lat="45.4771953" lon="9.1749545"/>
+    <nd ref="6451388398" lat="45.4772145" lon="9.1749817"/>
+    <nd ref="7143746544" lat="45.4772245" lon="9.1749958"/>
+    <nd ref="1813533940" lat="45.4772523" lon="9.1750354"/>
+    <nd ref="6451388397" lat="45.4772802" lon="9.1750750"/>
     <tag k="crossing" v="traffic_signals"/>
     <tag k="crossing:island" v="no"/>
     <tag k="crossing:markings" v="zebra"/>
@@ -228078,11 +228081,13 @@
     <tag k="surface" v="asphalt"/>
     <tag k="traffic_signals:arrow" v="yes"/>
   </way>
-  <way id="1500650848" version="2" timestamp="2026-06-05T13:16:50Z" changeset="183695621" uid="15264988" user="nicola_yubo">
-    <bounds minlat="45.4776218" minlon="9.1755668" maxlat="45.4777118" maxlon="9.1757122"/>
-    <nd ref="6451388403" lat="45.4776218" lon="9.1755668"/>
-    <nd ref="3915124032" lat="45.4776593" lon="9.1756274"/>
-    <nd ref="13739243385" lat="45.4777118" lon="9.1757122"/>
+  <way id="1500650848" version="3" timestamp="2026-12-31T14:44:56Z" changeset="194080061" uid="10893865" user="Emanuele Lorenzo Corti">
+    <bounds minlat="45.4776030" minlon="9.1755758" maxlat="45.4777132" maxlon="9.1757102"/>
+    <nd ref="6451388403" lat="45.4776030" lon="9.1755758"/>
+    <nd ref="14537278481" lat="45.4776297" lon="9.1755766"/>
+    <nd ref="14537238381" lat="45.4776436" lon="9.1755986"/>
+    <nd ref="3915124032" lat="45.4776612" lon="9.1756268"/>
+    <nd ref="13739243385" lat="45.4777132" lon="9.1757102"/>
     <tag k="crossing" v="uncontrolled"/>
     <tag k="crossing:markings" v="yes"/>
     <tag k="footway" v="crossing"/>
@@ -232710,6 +232715,21 @@
     <tag k="crossing:signals" v="no"/>
     <tag k="footway" v="crossing"/>
     <tag k="highway" v="footway"/>
+  </way>
+  <way id="1599132544" version="1" timestamp="2027-01-01T06:04:46Z" changeset="194105060" uid="22199592" user="LucaStef">
+    <bounds minlat="45.4680400" minlon="9.2226129" maxlat="45.4680467" maxlon="9.2228370"/>
+    <nd ref="14538754493" lat="45.4680467" lon="9.2228370"/>
+    <nd ref="14538754492" lat="45.4680442" lon="9.2227616"/>
+    <nd ref="14538754491" lat="45.4680430" lon="9.2227111"/>
+    <nd ref="14538754494" lat="45.4680400" lon="9.2226129"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="asphalt"/>
   </way>
 
 </osm>

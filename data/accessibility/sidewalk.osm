@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osm version="0.6" generator="Overpass API via overpass-rust v.0.5.0">
 <note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
-<meta osm_base="2026-12-31T10:16:05Z" areas="2026-12-31T10:16:05Z"/>
+<meta osm_base="2027-01-01T10:37:21Z" areas="2027-01-01T10:37:21Z"/>
 
   <way id="7980051" version="26" timestamp="2022-06-21T12:16:40Z" changeset="122665933" uid="8350372" user="Balaabirami">
     <bounds minlat="45.4675638" minlon="9.1816872" maxlat="45.4678256" maxlon="9.1819163"/>
@@ -33528,7 +33528,7 @@
     <nd ref="6555701117" lat="45.4768804" lon="9.1768203"/>
     <nd ref="6555701116" lat="45.4768990" lon="9.1767935"/>
     <nd ref="6555701115" lat="45.4770973" lon="9.1765351"/>
-    <nd ref="13739243385" lat="45.4777118" lon="9.1757122"/>
+    <nd ref="13739243385" lat="45.4777132" lon="9.1757102"/>
     <nd ref="9623929572" lat="45.4777332" lon="9.1756835"/>
     <nd ref="9532685817" lat="45.4779166" lon="9.1759644"/>
     <tag k="footway" v="sidewalk"/>
@@ -33756,28 +33756,54 @@
     <tag k="highway" v="footway"/>
     <tag k="surface" v="asphalt"/>
   </way>
-  <way id="688104095" version="10" timestamp="2026-04-09T10:15:16Z" changeset="181089025" uid="1404750" user="Yiyi_">
-    <bounds minlat="45.4765990" minlon="9.1752142" maxlat="45.4776218" maxlon="9.1768623"/>
-    <nd ref="9685417546" lat="45.4767705" lon="9.1768623"/>
-    <nd ref="13718209887" lat="45.4767764" lon="9.1767910"/>
-    <nd ref="6555701111" lat="45.4767898" lon="9.1767399"/>
-    <nd ref="6555701110" lat="45.4770171" lon="9.1764302"/>
-    <nd ref="6451388405" lat="45.4774877" lon="9.1757794"/>
-    <nd ref="6451388403" lat="45.4776218" lon="9.1755668"/>
-    <nd ref="13259757125" lat="45.4774215" lon="9.1752732"/>
-    <nd ref="6451388401" lat="45.4773814" lon="9.1752142"/>
-    <nd ref="6451388400" lat="45.4771834" lon="9.1755883"/>
-    <nd ref="6577687334" lat="45.4771831" lon="9.1756245"/>
-    <nd ref="6451403577" lat="45.4768702" lon="9.1760125"/>
-    <nd ref="6555701114" lat="45.4765990" lon="9.1764274"/>
-    <nd ref="6555701113" lat="45.4766064" lon="9.1765255"/>
-    <nd ref="6555701112" lat="45.4767260" lon="9.1767619"/>
+  <way id="688104095" version="11" timestamp="2026-12-31T14:44:56Z" changeset="194080061" uid="10893865" user="Emanuele Lorenzo Corti">
+    <bounds minlat="45.4765950" minlon="9.1752358" maxlat="45.4776030" maxlon="9.1768586"/>
+    <nd ref="6555701112" lat="45.4767713" lon="9.1768586"/>
+    <nd ref="14537278492" lat="45.4767727" lon="9.1768351"/>
+    <nd ref="13718209887" lat="45.4767757" lon="9.1768117"/>
+    <nd ref="6555701111" lat="45.4767798" lon="9.1767889"/>
+    <nd ref="14537278490" lat="45.4767854" lon="9.1767661"/>
+    <nd ref="14537278493" lat="45.4767928" lon="9.1767444"/>
+    <nd ref="14537278491" lat="45.4768013" lon="9.1767227"/>
+    <nd ref="14537278494" lat="45.4768111" lon="9.1767032"/>
+    <nd ref="14537278489" lat="45.4768224" lon="9.1766855"/>
+    <nd ref="14537278469" lat="45.4769125" lon="9.1765659"/>
+    <nd ref="6555701110" lat="45.4769191" lon="9.1764897"/>
+    <nd ref="6451388403" lat="45.4776030" lon="9.1755758"/>
+    <nd ref="14537278482" lat="45.4774186" lon="9.1752798"/>
+    <nd ref="6451388401" lat="45.4773913" lon="9.1752358"/>
+    <nd ref="14537278485" lat="45.4773671" lon="9.1752361"/>
+    <nd ref="14537278470" lat="45.4773331" lon="9.1752365"/>
+    <nd ref="14537278480" lat="45.4773118" lon="9.1752795"/>
+    <nd ref="14537278478" lat="45.4772927" lon="9.1753241"/>
+    <nd ref="14537278479" lat="45.4772753" lon="9.1753712"/>
+    <nd ref="14537278471" lat="45.4772592" lon="9.1754183"/>
+    <nd ref="14537278476" lat="45.4772518" lon="9.1754422"/>
+    <nd ref="14537278475" lat="45.4772436" lon="9.1754657"/>
+    <nd ref="14537278477" lat="45.4772349" lon="9.1754891"/>
+    <nd ref="14537278472" lat="45.4772258" lon="9.1755118"/>
+    <nd ref="14537278473" lat="45.4772162" lon="9.1755343"/>
+    <nd ref="14537278474" lat="45.4772058" lon="9.1755560"/>
+    <nd ref="6451388400" lat="45.4771837" lon="9.1755987"/>
+    <nd ref="6577687334" lat="45.4771834" lon="9.1756368"/>
+    <nd ref="14537278495" lat="45.4766711" lon="9.1763220"/>
+    <nd ref="14537278488" lat="45.4766641" lon="9.1763117"/>
+    <nd ref="6451403577" lat="45.4766215" lon="9.1763695"/>
+    <nd ref="14537278502" lat="45.4766115" lon="9.1763861"/>
+    <nd ref="14537278497" lat="45.4766037" lon="9.1764051"/>
+    <nd ref="14537278501" lat="45.4765983" lon="9.1764264"/>
+    <nd ref="14537278496" lat="45.4765956" lon="9.1764492"/>
+    <nd ref="14537278500" lat="45.4765950" lon="9.1764724"/>
+    <nd ref="14537278498" lat="45.4765972" lon="9.1764956"/>
+    <nd ref="14537278499" lat="45.4766028" lon="9.1765172"/>
+    <nd ref="6555701113" lat="45.4766107" lon="9.1765374"/>
+    <nd ref="6555701112" lat="45.4767713" lon="9.1768586"/>
     <tag k="footway" v="sidewalk"/>
     <tag k="highway" v="footway"/>
     <tag k="surface" v="asphalt"/>
   </way>
   <way id="688105159" version="11" timestamp="2025-09-26T11:54:17Z" changeset="172481761" uid="118134" user="scai">
-    <bounds minlat="45.4775008" minlon="9.1728338" maxlat="45.4794042" maxlon="9.1759579"/>
+    <bounds minlat="45.4775030" minlon="9.1728338" maxlat="45.4794042" maxlon="9.1759579"/>
     <nd ref="9985902654" lat="45.4786509" lon="9.1750190"/>
     <nd ref="9493100501" lat="45.4786296" lon="9.1750627"/>
     <nd ref="9493100495" lat="45.4785664" lon="9.1751927"/>
@@ -33785,7 +33811,7 @@
     <nd ref="9493100493" lat="45.4782944" lon="9.1754913"/>
     <nd ref="6451403563" lat="45.4781454" lon="9.1758098"/>
     <nd ref="6451403565" lat="45.4780807" lon="9.1759579"/>
-    <nd ref="6451403566" lat="45.4775008" lon="9.1750691"/>
+    <nd ref="6451403566" lat="45.4775030" lon="9.1750723"/>
     <nd ref="6451403569" lat="45.4780252" lon="9.1743592"/>
     <nd ref="6451417908" lat="45.4781975" lon="9.1740753"/>
     <nd ref="6451417907" lat="45.4784010" lon="9.1736443"/>
@@ -44278,8 +44304,8 @@
     <tag k="surface" v="asphalt"/>
   </way>
   <way id="725066422" version="6" timestamp="2025-09-19T03:53:58Z" changeset="172140268" uid="23065560" user="PedestrianMapping_MapObscura">
-    <bounds minlat="45.4761512" minlon="9.1733224" maxlat="45.4771957" maxlon="9.1749544"/>
-    <nd ref="6451378667" lat="45.4771957" lon="9.1749544"/>
+    <bounds minlat="45.4761512" minlon="9.1733224" maxlat="45.4771953" maxlon="9.1749545"/>
+    <nd ref="6451378667" lat="45.4771953" lon="9.1749545"/>
     <nd ref="6451378666" lat="45.4770126" lon="9.1746596"/>
     <nd ref="6451666181" lat="45.4769404" lon="9.1745434"/>
     <nd ref="9212595061" lat="45.4763724" lon="9.1736673"/>
@@ -45916,7 +45942,7 @@
     <tag k="smoothness" v="good"/>
   </way>
   <way id="726101385" version="12" timestamp="2023-11-08T11:41:18Z" changeset="143774773" uid="1404750" user="Yiyi_">
-    <bounds minlat="45.4760733" minlon="9.1749544" maxlat="45.4772606" maxlon="9.1801872"/>
+    <bounds minlat="45.4760733" minlon="9.1749545" maxlat="45.4772606" maxlon="9.1801872"/>
     <nd ref="9985865901" lat="45.4772606" lon="9.1801872"/>
     <nd ref="9214570171" lat="45.4771257" lon="9.1792651"/>
     <nd ref="9214570170" lat="45.4770504" lon="9.1789545"/>
@@ -45947,7 +45973,7 @@
     <nd ref="6451378673" lat="45.4761010" lon="9.1764613"/>
     <nd ref="6451378672" lat="45.4761427" lon="9.1763651"/>
     <nd ref="6451378671" lat="45.4769701" lon="9.1752576"/>
-    <nd ref="6451378667" lat="45.4771957" lon="9.1749544"/>
+    <nd ref="6451378667" lat="45.4771953" lon="9.1749545"/>
     <tag k="footway" v="sidewalk"/>
     <tag k="highway" v="footway"/>
     <tag k="lit" v="yes"/>
@@ -71955,7 +71981,7 @@
     <tag k="footway" v="sidewalk"/>
     <tag k="highway" v="footway"/>
   </way>
-  <way id="924381332" version="3" timestamp="2024-05-14T20:58:09Z" changeset="151331958" uid="602784" user="fedc">
+  <way id="924381332" version="4" timestamp="2026-12-31T18:51:22Z" changeset="194090462" uid="579545" user="Aury88">
     <bounds minlat="45.4328945" minlon="9.2253152" maxlat="45.4350961" maxlon="9.2278826"/>
     <nd ref="11465360606" lat="45.4328945" lon="9.2253152"/>
     <nd ref="11905245170" lat="45.4334286" lon="9.2259284"/>
@@ -71964,6 +71990,7 @@
     <nd ref="8579266657" lat="45.4350961" lon="9.2278826"/>
     <tag k="footway" v="sidewalk"/>
     <tag k="highway" v="footway"/>
+    <tag k="surface" v="asphalt"/>
   </way>
   <way id="924381333" version="3" timestamp="2023-12-29T10:42:28Z" changeset="145655120" uid="8350372" user="Balaabirami">
     <bounds minlat="45.4352042" minlon="9.2280019" maxlat="45.4366954" maxlon="9.2297159"/>
@@ -141293,14 +141320,6 @@
     <tag k="footway" v="sidewalk"/>
     <tag k="highway" v="footway"/>
     <tag k="lit" v="yes"/>
-    <tag k="surface" v="asphalt"/>
-  </way>
-  <way id="1053932164" version="2" timestamp="2024-01-28T16:31:24Z" changeset="146786077" uid="1404750" user="Yiyi_">
-    <bounds minlat="45.4767260" minlon="9.1767619" maxlat="45.4767705" maxlon="9.1768623"/>
-    <nd ref="6555701112" lat="45.4767260" lon="9.1767619"/>
-    <nd ref="9685417546" lat="45.4767705" lon="9.1768623"/>
-    <tag k="footway" v="sidewalk"/>
-    <tag k="highway" v="footway"/>
     <tag k="surface" v="asphalt"/>
   </way>
   <way id="1053934500" version="1" timestamp="2022-04-22T12:05:57Z" changeset="120047862" uid="8350372" user="Balaabirami">
@@ -252500,13 +252519,10 @@
     <tag k="highway" v="footway"/>
     <tag k="surface" v="asphalt"/>
   </way>
-  <way id="1418150206" version="2" timestamp="2025-12-13T23:55:57Z" changeset="175902784" uid="10893865" user="Emanuele Lorenzo Corti">
-    <bounds minlat="45.4685507" minlon="9.2236670" maxlat="45.4685625" maxlon="9.2237134"/>
+  <way id="1418150206" version="3" timestamp="2027-01-01T06:04:46Z" changeset="194105060" uid="22199592" user="LucaStef">
+    <bounds minlat="45.4685445" minlon="9.2236670" maxlat="45.4685625" maxlon="9.2237134"/>
     <nd ref="9763701570" lat="45.4685625" lon="9.2236670"/>
-    <nd ref="13375084624" lat="45.4685564" lon="9.2236684"/>
-    <nd ref="13375084623" lat="45.4685520" lon="9.2236735"/>
-    <nd ref="13375084625" lat="45.4685507" lon="9.2236823"/>
-    <nd ref="13375084622" lat="45.4685513" lon="9.2236904"/>
+    <nd ref="13375084623" lat="45.4685445" lon="9.2236680"/>
     <nd ref="9763701573" lat="45.4685565" lon="9.2237134"/>
     <tag k="bicycle" v="permissive"/>
     <tag k="footway" v="sidewalk"/>
@@ -270434,8 +270450,8 @@
     <tag k="highway" v="footway"/>
   </way>
   <way id="1449856948" version="1" timestamp="2025-11-11T18:58:18Z" changeset="174526310" uid="22891835" user="VLD299">
-    <bounds minlat="45.4680466" minlon="9.2228345" maxlat="45.4680585" maxlon="9.2228557"/>
-    <nd ref="9763667188" lat="45.4680585" lon="9.2228345"/>
+    <bounds minlat="45.4680466" minlon="9.2228368" maxlat="45.4680572" maxlon="9.2228557"/>
+    <nd ref="9763667188" lat="45.4680572" lon="9.2228368"/>
     <nd ref="13298098049" lat="45.4680466" lon="9.2228557"/>
     <tag k="footway" v="sidewalk"/>
     <tag k="highway" v="footway"/>
@@ -281826,6 +281842,22 @@
     <tag k="footway" v="sidewalk"/>
     <tag k="highway" v="footway"/>
     <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1599132543" version="1" timestamp="2027-01-01T06:04:46Z" changeset="194105060" uid="22199592" user="LucaStef">
+    <bounds minlat="45.4684869" minlon="9.2236680" maxlat="45.4685445" maxlon="9.2236714"/>
+    <nd ref="13375084623" lat="45.4685445" lon="9.2236680"/>
+    <nd ref="14538754490" lat="45.4684869" lon="9.2236714"/>
+    <tag k="bicycle" v="permissive"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1599132545" version="1" timestamp="2027-01-01T06:04:46Z" changeset="194105060" uid="22199592" user="LucaStef">
+    <bounds minlat="45.4680466" minlon="9.2228370" maxlat="45.4680467" maxlon="9.2228557"/>
+    <nd ref="13298098049" lat="45.4680466" lon="9.2228557"/>
+    <nd ref="14538754493" lat="45.4680467" lon="9.2228370"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
   </way>
 
 </osm>

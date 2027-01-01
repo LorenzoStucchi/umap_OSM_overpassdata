@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osm version="0.6" generator="Overpass API via overpass-rust v.0.5.0">
 <note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
-<meta osm_base="2026-12-31T10:26:09Z" areas="2026-12-31T10:26:09Z"/>
+<meta osm_base="2027-01-01T10:47:35Z" areas="2027-01-01T10:47:35Z"/>
 
   <node id="21226369" lat="45.4684048" lon="9.1755230" version="25" timestamp="2026-09-28T22:55:57Z" changeset="189701847" uid="5164" user="woodpeck">
     <tag k="description" v="Area STIBM: Mi1"/>
@@ -49005,19 +49005,20 @@
     <tag k="ref:vatin" v="IT10049070963"/>
     <tag k="wheelchair" v="yes"/>
   </node>
-  <node id="12310457500" lat="45.5114150" lon="9.1751997" version="1" timestamp="2024-11-03T22:11:20Z" changeset="158719473" uid="33407" user="Zaffo80">
+  <node id="12310457500" lat="45.5114150" lon="9.1751997" version="2" timestamp="2026-12-31T22:02:37Z" changeset="194095183" uid="665046" user="pinuz58">
     <tag k="addr:city" v="Milano"/>
     <tag k="addr:housenumber" v="57"/>
     <tag k="addr:postcode" v="20161"/>
     <tag k="addr:street" v="Via Pellegrino Rossi"/>
     <tag k="contact:email" v="info@studiorebirth.it"/>
     <tag k="contact:facebook" v="https://www.facebook.com/studiorebirth.it"/>
+    <tag k="contact:instagram" v="https://www.instagram.com/michele_studiorebirth/"/>
     <tag k="contact:mobile" v="+39 340 669 0132"/>
-    <tag k="contact:website" v="https://www.studiorebirth.it"/>
+    <tag k="contact:website" v="https://studiorebirth.it"/>
     <tag k="healthcare" v="alternative"/>
     <tag k="healthcare:speciality" v="osteopathy"/>
     <tag k="name" v="Studio Rebirth"/>
-    <tag k="opening_hours" v="Mo-Fr 09:00-19:00"/>
+    <tag k="opening_hours" v="Mo-Fr 09:00-12:00, 15:00-19:00"/>
     <tag k="operator" v="Michele Pino"/>
     <tag k="ref:vatin" v="IT07294530964"/>
     <tag k="wheelchair" v="yes"/>
@@ -66187,23 +66188,6 @@
     <tag k="social_facility:for" v="disabled;senior"/>
     <tag k="wheelchair" v="yes"/>
   </way>
-  <way id="680786078" version="3" timestamp="2026-05-11T06:34:58Z" changeset="182495419" uid="13697350" user="c674a">
-    <center lat="45.4773863" lon="9.1755157"/>
-    <nd ref="1303484706"/>
-    <nd ref="13816813888"/>
-    <nd ref="13816813887"/>
-    <nd ref="6374717366"/>
-    <nd ref="6374717358"/>
-    <nd ref="6374717359"/>
-    <nd ref="13259757123"/>
-    <nd ref="6374717360"/>
-    <nd ref="6374717361"/>
-    <nd ref="1303484706"/>
-    <tag k="barrier" v="fence"/>
-    <tag k="leisure" v="dog_park"/>
-    <tag k="opening_hours" v="24/7"/>
-    <tag k="wheelchair" v="no"/>
-  </way>
   <way id="688121063" version="3" timestamp="2026-02-03T17:08:34Z" changeset="178060291" uid="13840929" user="aa30mom">
     <center lat="45.4477050" lon="9.1385306"/>
     <nd ref="6451574933"/>
@@ -71275,6 +71259,27 @@
     <tag k="barrier" v="fence"/>
     <tag k="leisure" v="dog_park"/>
     <tag k="wheelchair" v="yes"/>
+  </way>
+  <way id="1598968646" version="1" timestamp="2026-12-31T14:44:56Z" changeset="194080061" uid="10893865" user="Emanuele Lorenzo Corti">
+    <center lat="45.4773922" lon="9.1755047"/>
+    <nd ref="14537278426"/>
+    <nd ref="14537278420"/>
+    <nd ref="14537278432"/>
+    <nd ref="14537278431"/>
+    <nd ref="14537278430"/>
+    <nd ref="14537278435"/>
+    <nd ref="14537278434"/>
+    <nd ref="14537278433"/>
+    <nd ref="14537278436"/>
+    <nd ref="14537278437"/>
+    <nd ref="14537278429"/>
+    <nd ref="14537278428"/>
+    <nd ref="13259757123"/>
+    <nd ref="14537278427"/>
+    <nd ref="14537278426"/>
+    <tag k="leisure" v="dog_park"/>
+    <tag k="opening_hours" v="24/7"/>
+    <tag k="wheelchair" v="no"/>
   </way>
 
 </osm>
